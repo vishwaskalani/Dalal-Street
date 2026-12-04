@@ -1,0 +1,4 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Parag Milk Foods,PARAGMILK,/company/PARAGMILK/consolidated/,357,"4,810",Nov 2026,Sep 2026,True,40.49,42.24,1.75,7.59,8.01,0.42,2.87,2.6,-0.27,,,,48.67,46.79,-1.88,89477.0,84648.0,-4829.0
+Auto.Corp.of Goa,ACGL,/company/ACGL/,"1,770","1,052",Nov 2026,Sep 2026,True,48.98,50.17,1.19,0.01,0.01,0.0,,,,,,,51.01,49.81,-1.2,11942.0,12415.0,473.0
+Minda Corp,MINDACORP,/company/MINDACORP/consolidated/,707,"17,451",Nov 2026,Sep 2026,True,64.84,65.93,1.09,9.36,8.96,-0.4,17.92,17.55,-0.37,,,,6.31,6.04,-0.27,100704.0,99037.0,-1667.0
