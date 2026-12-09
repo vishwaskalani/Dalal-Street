@@ -1,0 +1,3 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Vinyas Innovativ,VINYAS,/company/VINYAS/,"1,510","1,915",Dec 2026,Sep 2026,True,29.18,27.99,-1.19,1.22,1.18,-0.04,6.7,8.81,2.11,,,,62.9,62.02,-0.88,2108.0,2090.0,-18.0
+Commerl. Synbags,COMSYN,/company/COMSYN/,252,"1,058",Dec 2026,Sep 2026,True,60.75,60.89,0.14,2.33,1.82,-0.51,0.05,0.0,-0.05,,,,36.86,37.29,0.43,5650.0,5525.0,-125.0
