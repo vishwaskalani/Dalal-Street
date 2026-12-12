@@ -1,0 +1,5 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+AU Small Finance,AUBANK,/company/AUBANK/,955,"71,820",Dec 2026,Sep 2026,True,22.66,20.91,-1.75,36.06,35.55,-0.51,32.84,35.7,2.86,,,,8.45,7.84,-0.61,163131.0,162650.0,-481.0
+Ujjivan Small,UJJIVANSFB,/company/UJJIVANSFB/,52,"10,574",Dec 2026,Sep 2026,True,0.0,0.0,0.0,18.03,19.99,1.96,36.0,34.65,-1.35,,,,45.97,45.36,-0.61,761998.0,767471.0,5473.0
+Evonile Pharma,EVONILE,/company/EVONILE/,"1,419","4,962",Dec 2026,Sep 2026,True,70.68,73.25,2.57,1.21,1.08,-0.13,1.5,1.7,0.2,,,,26.61,23.97,-2.64,38127.0,38863.0,736.0
+John Cockerill,COCKERILL,/company/COCKERILL/consolidated/,"8,112","4,006",Dec 2026,Sep 2026,True,70.44,72.4,1.96,0.21,0.13,-0.08,0.17,0.21,0.04,,,,29.17,27.25,-1.92,15169.0,14928.0,-241.0
