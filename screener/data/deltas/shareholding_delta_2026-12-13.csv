@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Swaraj Suiting,SWARAJ,/company/SWARAJ/consolidated/,437,"1,328",Dec 2026,Sep 2026,True,62.72,55.8,-6.92,0.08,0.24,0.16,3.41,13.06,9.65,,,,33.79,30.91,-2.88,2271.0,2382.0,111.0
