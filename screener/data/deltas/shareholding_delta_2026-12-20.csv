@@ -1,0 +1,5 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Shalimar Paints,SHALPAINTS,/company/SHALPAINTS/consolidated/,151,"2,043",Dec 2026,Sep 2026,True,74.96,17.33,-57.63,0.02,8.74,8.72,0.03,5.55,5.52,,,,24.99,68.38,43.39,31525.0,31718.0,193.0
+Capri Global,CGCL,/company/CGCL/consolidated/,258,"24,799",Dec 2026,Sep 2026,True,59.92,51.42,-8.5,13.0,20.35,7.35,17.05,17.3,0.25,,,,10.03,10.96,0.93,81211.0,69131.0,-12080.0
+Baazar Style,STYLEBAAZA,/company/STYLEBAAZA/,697,"5,784",Dec 2026,Sep 2026,True,35.99,31.57,-4.42,2.23,4.93,2.7,1.32,0.0,-1.32,,,,60.45,63.5,3.05,52535.0,43917.0,-8618.0
+Utssav CZ Gold,UTSSAV,/company/UTSSAV/,376,"1,880",Dec 2026,Sep 2026,True,72.55,72.55,0.0,0.02,0.04,0.02,0.0,0.0,0.0,,,,27.43,27.41,-0.02,1483.0,1709.0,226.0
