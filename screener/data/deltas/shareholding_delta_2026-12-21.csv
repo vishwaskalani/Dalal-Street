@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Apollo Micro Sys,APOLLO,/company/APOLLO/consolidated/,420,"15,592",Dec 2026,Sep 2026,True,49.98,48.25,-1.73,5.95,8.5,2.55,1.5,1.78,0.28,,,,42.58,41.48,-1.1,424721.0,424744.0,23.0
