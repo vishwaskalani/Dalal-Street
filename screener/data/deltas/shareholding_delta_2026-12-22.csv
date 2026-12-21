@@ -1,0 +1,3 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Yatharth Hospit.,YATHARTH,/company/YATHARTH/consolidated/,"1,115","10,743",Dec 2026,Sep 2026,True,55.8,49.15,-6.65,7.05,17.92,10.87,10.94,10.2,-0.74,,,,26.21,22.75,-3.46,99397.0,99539.0,142.0
+Max Estates,MAXESTATES,/company/MAXESTATES/consolidated/,589,"9,637",Dec 2026,Sep 2026,True,45.23,47.09,1.86,26.34,25.26,-1.08,8.73,8.65,-0.08,,,,19.69,19.0,-0.69,28906.0,28659.0,-247.0
