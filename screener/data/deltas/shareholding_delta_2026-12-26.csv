@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Man Infra,MANINFRA,/company/MANINFRA/consolidated/,96.53,"3,771",Dec 2026,Sep 2026,True,62.52,64.6,2.08,1.79,1.7,-0.09,0.03,0.05,0.02,,,,35.66,33.64,-2.02,86247.0,83706.0,-2541.0
