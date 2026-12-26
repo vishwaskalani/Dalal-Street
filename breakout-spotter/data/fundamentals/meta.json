@@ -1,0 +1,18 @@
+{
+  "universe": "Strong fundamentals",
+  "ran_at": "2026-12-26T14:30+05:30",
+  "prices_to": "2026-12-24",
+  "stocks": 147,
+  "missing": [
+    "526775",
+    "543619",
+    "DANISH",
+    "517172",
+    "540718",
+    "544458",
+    "501261"
+  ],
+  "nifty": 25280.4,
+  "nifty_dma200": 24016.7,
+  "nifty_above_dma200": true
+}

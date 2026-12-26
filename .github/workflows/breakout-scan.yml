@@ -1,0 +1,84 @@
+name: Breakout scan
+run-name: Breakout scan · ${{ inputs.universe || 'all (scheduled)' }}
+
+# Monthly/yearly breakouts only change on monthly closes, so the schedule is
+# every Friday evening (for breakouts FORMING before the month ends) and the
+# 1st of each month (when last month's candle is final). 14:00 UTC = 19:30 IST.
+# The app's "Run check" button triggers workflow_dispatch for one stock set.
+on:
+  schedule:
+    - cron: "0 14 * * 5"
+    - cron: "0 14 1 * *"
+  workflow_dispatch:
+    inputs:
+      universe:
+        description: "Stock set to scan"
+        type: choice
+        options: [nifty200, fundamentals, all]
+        default: all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: breakout-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      UNIVERSES: ${{ (inputs.universe == '' || inputs.universe == 'all') && 'nifty200 fundamentals' || inputs.universe }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r breakout-spotter/requirements.txt
+
+      # Rebuild the stock lists. A failure keeps the committed list, so an
+      # NSE or screener.in hiccup never blocks the scan.
+      - name: Refresh stock lists
+        working-directory: breakout-spotter
+        env:
+          SCREENER_USERNAME: ${{ secrets.SCREENER_USERNAME }}
+          SCREENER_PASSWORD: ${{ secrets.SCREENER_PASSWORD }}
+        run: python universes.py $UNIVERSES || echo "Keeping the committed list(s)."
+
+      # Re-measure the chance tables once a month on the scheduled run.
+      - name: Recalibrate
+        if: github.event_name == 'schedule' && contains(env.UNIVERSES, 'nifty200')
+        working-directory: breakout-spotter
+        run: python backtest.py > /dev/null
+
+      - name: Scan
+        working-directory: breakout-spotter
+        env:
+          SMTP_USER:     ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          for u in $UNIVERSES; do
+            if [ "${{ github.event_name }}" = "schedule" ]; then
+              python breakspotter.py --universe "$u" --mail-to kalanivishwas33@gmail.com
+            else
+              python breakspotter.py --universe "$u"
+            fi
+          done
+
+      - name: Commit results
+        run: |
+          git add breakout-spotter/data breakout-spotter/universes
+          if git diff --cached --quiet; then
+            echo "Nothing changed — nothing to commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: breakout scan $(TZ=Asia/Kolkata date +%F) ($UNIVERSES)"
+          git pull --rebase
+          git push

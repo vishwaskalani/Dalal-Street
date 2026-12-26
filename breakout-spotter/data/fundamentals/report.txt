@@ -1,0 +1,45 @@
+Breakout scan of 147 stocks (Strong fundamentals), prices to 24-Dec-2026
+Nifty 50 25,280 is above its 200-DMA (24,017) as of 24-Dec-2026.
+No Yahoo data for: 526775 543619 DANISH 517172 540718 544458 501261
+
+━━ MONTHLY ━━
+
+FORMING (7)
+    SYMBOL CHANCE  SCORE    CLOSE    LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X   RS%  TOUCHES                        MISSING
+   CARRARO    63%   75.0    639.8    609.9 2026-06-23        6        4.9 2026-12-07   12.2   2.0        1                  BLUESKY TREND
+KRISHNADEF    58%   65.0  1,496.5  1,400.0 2026-06-22        6        6.9 2026-12-01    1.0   7.8        2                   VOLUME CLOSE
+       BLS    58%   60.0    276.5    244.1 2026-09-07        3       13.3 2026-12-16    5.6  -0.7        1               BLUESKY TREND RS
+  FORCEMOT    44%   75.0 26,525.0 26,450.0 2026-02-18       10        0.3 2026-12-23    1.7  41.1        1                         MARGIN
+  JYOTICNC    36%   25.0  1,162.2  1,134.6 2026-09-21        3        2.4 2026-12-07    0.5  51.0        2    VOLUME CLOSE MARGIN BLUESKY
+JPOLYINVST    36%   15.0  1,050.1  1,033.0 2026-09-01        3        1.7 2026-12-18    0.4 -10.3        1 VOLUME MARGIN BLUESKY TREND RS
+       BSE    29%   40.0  4,251.0  4,219.9 2026-06-17        6        0.7 2026-12-18    0.9   1.7        2          VOLUME MARGIN BLUESKY
+
+CONFIRMED (1)
+SYMBOL CHANCE  SCORE  CLOSE  LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X  RS%  TOUCHES        MISSING
+HONASA    61%   65.0  575.3  509.8 2026-08-14        3       12.9 2026-11-17    0.8 17.3        1 VOLUME BLUESKY
+
+FAILED (8)
+    SYMBOL CHANCE  SCORE    CLOSE    LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X   RS%  TOUCHES                 MISSING
+    AJMERA      -   60.0    136.4    153.9 2026-02-10        9      -11.4 2026-11-23    4.0  22.7        1          MARGIN BLUESKY
+SHRINGARMS      -   60.0    212.1    266.5 2026-02-19        8      -20.4 2026-10-13    7.6  38.8        1            CLOSE MARGIN
+BANCOINDIA      -   50.0    688.0    693.6 2026-08-06        3       -0.8 2026-11-17    2.7   1.5        1    MARGIN BLUESKY TREND
+THOMASCOOK      -   45.0    120.0    120.9 2026-08-24        3       -0.8 2026-11-23    4.6  25.2        2    CLOSE MARGIN BLUESKY
+BAJAJHLDNG      -   40.0 11,376.0 11,846.0 2025-12-01       11       -4.0 2026-11-26    0.9   9.6        2   VOLUME MARGIN BLUESKY
+   MARSONS      -   40.0    118.3    146.8 2026-06-01        4      -19.4 2026-10-30    2.4  -4.5        2       MARGIN BLUESKY RS
+KALAMANDIR      -   35.0     90.2     92.0 2026-08-24        3       -2.0 2026-11-11    4.7 -24.2        1 MARGIN BLUESKY TREND RS
+   HUBTOWN      -   35.0    159.5    205.7 2026-08-20        3      -22.5 2026-11-26    6.6  -6.3        1 MARGIN BLUESKY TREND RS
+
+NEAR (1)
+ SYMBOL CHANCE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%  RS%  TOUCHES
+KSHINTL    24% 1,170.4 1,198.0 2026-09-09        3       -2.4 29.4        1
+
+━━ YEARLY ━━
+
+CONFIRMED (2)
+    SYMBOL CHANCE  SCORE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X  RS%  TOUCHES        MISSING
+DPABHUSHAN    72%   85.0 2,006.9 1,927.0 2024-10-22       24        4.1 2026-10-05    3.0 50.9        2          CLOSE
+       ACE    59%   65.0 1,323.2 1,277.0 2025-06-02       17        3.6 2026-11-26    1.2 39.2        2 VOLUME BLUESKY
+
+CHANCE = share of similar past setups that became a breakout that held.  VS_LEVEL% = price vs the level.
+BASE_MO = months the level held.  VOL_X = breakout-month volume vs prior.  RS% = return minus Nifty (6m monthly / 12m yearly).
+MISSING = fake-breakout checks the stock failed (see README).  A shortlist to study on the chart, not a buy list.
