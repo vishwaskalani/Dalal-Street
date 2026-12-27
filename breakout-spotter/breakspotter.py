@@ -42,6 +42,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -64,6 +65,7 @@ STATUS_ORDER = {"FORMING": 0, "CONFIRMED": 1, "FAILED": 2, "NEAR": 3}
 # Months searched for a breakout: this month and the two before it. An older
 # breakout that's still holding is a trend you're late to, not a fresh signal.
 RECENT = 3
+DOWNLOAD_TRIES = 3         # Yahoo drops tickers at random; retry the empties
 CHART_MONTHS = 72          # monthly candles kept per hit for the app's chart
 
 
@@ -86,6 +88,24 @@ def load_universe(path: Path) -> pd.DataFrame:
     return out.drop_duplicates("SYMBOL").reset_index(drop=True)
 
 
+def _download(symbols: list[str], threads: bool) -> dict[str, pd.DataFrame]:
+    tickers = [s if s.startswith("^") else f"{s}.NS" for s in symbols]
+    # auto_adjust=False keeps raw OHLC (split-adjusted, not dividend-
+    # adjusted), the same prices a TradingView chart shows, so the levels
+    # match what you'd draw yourself.
+    raw = yf.download(tickers, period="max", interval="1d", group_by="ticker",
+                      auto_adjust=False, threads=threads, progress=False)
+    out = {}
+    for sym, tk in zip(symbols, tickers):
+        if tk not in raw.columns.get_level_values(0):
+            continue
+        d = raw[tk][["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+        if not d.empty:
+            d.index = pd.DatetimeIndex(d.index).tz_localize(None)
+            out[sym] = d
+    return out
+
+
 def fetch_prices(symbols: list[str], use_cache: bool = True) -> dict[str, pd.DataFrame]:
     """Full daily history per symbol (plus the Nifty under NIFTY), split-adjusted."""
     CACHE_DIR.mkdir(exist_ok=True)
@@ -96,20 +116,18 @@ def fetch_prices(symbols: list[str], use_cache: bool = True) -> dict[str, pd.Dat
 
     want = [s for s in [*symbols, NIFTY] if s not in cached]
     if want:
-        tickers = [s if s.startswith("^") else f"{s}.NS" for s in want]
-        print(f"Downloading {len(tickers)} histories from Yahoo Finance…", file=sys.stderr)
-        # auto_adjust=False keeps raw OHLC (split-adjusted, not dividend-
-        # adjusted), the same prices a TradingView chart shows, so the levels
-        # match what you'd draw yourself.
-        raw = yf.download(tickers, period="max", interval="1d", group_by="ticker",
-                          auto_adjust=False, threads=True, progress=False)
-        for sym, tk in zip(want, tickers):
-            if tk not in raw.columns.get_level_values(0):
-                continue
-            d = raw[tk][["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
-            if not d.empty:
-                d.index = pd.DatetimeIndex(d.index).tz_localize(None)
-                cached[sym] = d
+        print(f"Downloading {len(want)} histories from Yahoo Finance…", file=sys.stderr)
+        # Yahoo's bulk download now and then returns nothing for a few tickers
+        # that are fine a moment later, so empties get two more tries. The
+        # retries run single-threaded, which Yahoo throttles less.
+        for attempt in range(DOWNLOAD_TRIES):
+            if attempt:
+                time.sleep(3 * attempt)
+            got = _download(want, threads=attempt == 0)
+            cached.update(got)
+            want = [s for s in want if s not in got]
+            if not want:
+                break
         for old in CACHE_DIR.glob("prices_*.pkl"):
             old.unlink()
         pd.to_pickle(cached, cp)
