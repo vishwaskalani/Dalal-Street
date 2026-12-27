@@ -1,5 +1,6 @@
-Breakout scan of 200 stocks (Nifty 200), prices to 24-Dec-2026
+Breakout scan of 198 stocks (Nifty 200), prices to 24-Dec-2026
 Nifty 50 25,280 is above its 200-DMA (24,017) as of 24-Dec-2026.
+No Yahoo data for: FORTIS HAL
 
 ━━ MONTHLY ━━
 
@@ -52,16 +53,11 @@ HINDUNILVR      -   15.0  2,125.0  2,138.0 2026-08-03        3       -0.6 2026-1
   HDFCLIFE      -   15.0    583.2    588.0 2026-07-16        4       -0.8 2026-11-12    0.9 -11.0        1 VOLUME MARGIN BLUESKY TREND RS
 BLUESTARCO      -   15.0  1,615.0  1,737.6 2026-08-04        3       -7.1 2026-11-19    1.2  -3.4        2 VOLUME MARGIN BLUESKY TREND RS
 
-NEAR (2)
-    SYMBOL CHANCE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   RS%  TOUCHES
-INDUSINDBK    24% 1,015.2 1,017.9 2026-09-07        3       -0.3   6.0        2
-    FORTIS    21%   907.6   921.5 2026-09-01        3       -1.5 -12.7        1
+NEAR (1)
+    SYMBOL CHANCE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%  RS%  TOUCHES
+INDUSINDBK    24% 1,015.2 1,017.9 2026-09-07        3       -0.3  6.0        2
 
 ━━ YEARLY ━━
-
-FORMING (1)
-SYMBOL CHANCE  SCORE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X  RS%  TOUCHES       MISSING
-   HAL    35%   55.0 5,678.0 5,674.8 2024-07-09       29        0.1 2026-12-21    1.2 35.5        1 VOLUME MARGIN
 
 CONFIRMED (6)
     SYMBOL CHANCE  SCORE   CLOSE   LEVEL LEVEL_DATE  BASE_MO  VS_LEVEL%   BROKE_ON  VOL_X  RS%  TOUCHES        MISSING
