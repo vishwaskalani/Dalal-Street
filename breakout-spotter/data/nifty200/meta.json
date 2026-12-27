@@ -1,12 +1,9 @@
 {
   "universe": "Nifty 200",
-  "ran_at": "2026-12-27T12:28+05:30",
+  "ran_at": "2026-12-27T12:31+05:30",
   "prices_to": "2026-12-24",
-  "stocks": 198,
-  "missing": [
-    "FORTIS",
-    "HAL"
-  ],
+  "stocks": 200,
+  "missing": [],
   "nifty": 25280.4,
   "nifty_dma200": 24016.7,
   "nifty_above_dma200": true
