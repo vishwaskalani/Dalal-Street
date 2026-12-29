@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Ind-Swift Labs.,INDSWFTLAB,/company/INDSWFTLAB/consolidated/,284,"2,513",Dec 2026,Sep 2026,True,42.93,44.46,1.53,10.78,9.79,-0.99,0.2,0.25,0.05,,,,46.09,45.49,-0.6,42667.0,42295.0,-372.0
