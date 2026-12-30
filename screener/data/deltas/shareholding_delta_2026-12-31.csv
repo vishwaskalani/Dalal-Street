@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Choice Intl.,CHOICEIN,/company/CHOICEIN/consolidated/,364,"16,262",Dec 2026,Sep 2026,True,53.66,53.54,-0.12,9.97,11.0,1.03,0.29,0.44,0.15,,,,36.08,35.01,-1.07,24948.0,26676.0,1728.0
