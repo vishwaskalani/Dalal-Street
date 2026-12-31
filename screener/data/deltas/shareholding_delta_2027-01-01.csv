@@ -1,0 +1,3 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Bosch,BOSCHLTD,/company/BOSCHLTD/consolidated/,"2,855","1,68,423",Dec 2026,Sep 2026,True,70.54,70.54,0.0,7.21,7.23,0.02,15.17,14.5,-0.67,,,,7.07,7.71,0.64,66105.0,101989.0,35884.0
+JSW Steel,JSWSTEEL,/company/JSWSTEEL/consolidated/,"1,307","3,28,192",Dec 2026,Sep 2026,True,44.29,45.75,1.46,26.23,25.64,-0.59,11.34,10.9,-0.44,0.51,0.49,-0.02,17.5,17.04,-0.46,620717.0,687120.0,66403.0
