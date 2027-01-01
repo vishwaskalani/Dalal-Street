@@ -1,0 +1,2 @@
+name,ticker,url,cmp,market_cap,latest_quarter,prev_quarter,is_fresh,promoter_prev,promoter_latest,promoter_change,fii_prev,fii_latest,fii_change,dii_prev,dii_latest,dii_change,government_prev,government_latest,government_change,public_prev,public_latest,public_change,shareholders_prev,shareholders_latest,shareholders_change
+Global Education,GLOBAL,/company/GLOBAL/,199,"1,015",Dec 2026,Sep 2026,True,72.73,74.9,2.17,0.03,0.09,0.06,0.08,0.04,-0.04,,,,27.17,24.97,-2.2,15783.0,14523.0,-1260.0
