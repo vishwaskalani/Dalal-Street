@@ -1,26 +1,26 @@
 ━━ MONTHLY breakouts, 2009–2026, excess over 6 months ━━
         n  fake%  median_excess%  hit%
-all  2093   40.2             2.2  54.7
+all  2093   40.1             2.2  54.7
 
 By check
                    n  fake%  median_excess%  hit%
 MARGIN  pass   899.0   27.7             4.1  57.3
-        fail  1194.0   49.6             1.2  52.8
-VOLUME  pass   835.0   35.4             3.1  55.6
+        fail  1194.0   49.5             1.2  52.8
+VOLUME  pass   835.0   35.3             3.1  55.6
         fail  1258.0   43.4             2.0  54.2
 BLUESKY pass   465.0   29.3             4.3  57.2
-        fail  1628.0   43.3             2.0  54.0
-CLOSE   pass  1883.0   39.6             2.9  55.5
+        fail  1628.0   43.2             2.0  54.0
+CLOSE   pass  1883.0   39.5             2.9  55.5
         fail   210.0   45.5            -1.2  47.5
-RS      pass  1573.0   39.0             2.8  55.3
+RS      pass  1573.0   38.9             2.8  55.3
         fail   520.0   43.9             1.0  53.1
 TREND   pass  1381.0   39.3             3.2  56.0
-        fail   712.0   41.8             1.0  52.2
+        fail   712.0   41.7             1.0  52.2
 
 By score
            n  fake%  median_excess%  hit%
 <50    879.0   50.5             0.6  51.6
-50-69  685.0   38.8             3.5  56.9
+50-69  685.0   38.6             3.5  56.9
 70-84  275.0   26.0             1.0  52.1
 85+    254.0   23.7             6.1  62.4
 
